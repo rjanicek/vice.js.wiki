@@ -1,6 +1,6 @@
-Hi, this is such an amazing project.  I'd like to shine the light on it a little better.
+Hi, this is such an amazing project by rjanicek.  I'd like to shine the spotlight on it a little better.
 
-It's actually a Commodore64 in the browser, with SID, VIC, 1541, etc.  I think many more people would benefit from it than the attention it received when it was first announced.  Also, I would like to spread information about how to build it and make some contributions.
+It's a full Commodore64 in the browser, with SID, VIC, 1541, etc.  Plays games, demos and lets you write basic.  I think many more people would benefit from it than the attention it received when it was first announced.  Also, I would like to spread information about how to build it and make some contributions.  For example, I would like to be able to develop demos inside it.  It's not exactly my area of expertise (I'm firmware and DSP), but I'm willing to try.
 
 Therefore, I'm going to start the wiki for it!
 
