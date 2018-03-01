@@ -8,3 +8,13 @@ The world needs more C64's in the browser!  Let's build up the JS API!   Let's k
 aka suburbandsp
 http://diydsp.com
 
+Let's start with some of the key links from the Homepage:
+* https://github.com/rjanicek/vice.js
+
+* http://rjanicek.github.io/vice.js/c64-keyboard.html
+
+* http://rjanicek.github.io/vice.js/auto-run-a-D64-disk-image.html
+
+* https://www.reddit.com/r/c64/
+
+
