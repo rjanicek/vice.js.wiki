@@ -1,5 +1,7 @@
 Hi, this is such an amazing project.  I'd like to shine the light on it a little better.
 
+It's actually a Commodore64 in the browser, with SID, VIC, 1541, etc.  I think many more people would benefit from it than the attention it received when it was first announced.  Also, I would like to spread information about how to build it and make some contributions.
+
 Therefore, I'm going to start the wiki for it!
 
 The world needs more C64's in the browser!  Let's build up the JS API!   Let's knock some tasks off the list!  Let's teach beginners how to take part!  Let's make some more examples!  Woo-hoo!
