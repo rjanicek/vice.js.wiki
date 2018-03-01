@@ -8,6 +8,8 @@ The world needs more C64's in the browser!  Let's build up the JS API!   Let's k
 
 
 Let's start with some of the key links from the Homepage:
+* https://vice.janicek.co/c64/programs/games/#
+
 * https://github.com/rjanicek/vice.js
 
 * http://rjanicek.github.io/vice.js/c64-keyboard.html
