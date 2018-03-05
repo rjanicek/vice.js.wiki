@@ -18,7 +18,7 @@ Let's start with some of the key links from the Homepage:
 
 * https://www.reddit.com/r/c64/
 
-#Rebuilding
+# Rebuilding
 
 Recreating this project is non-trivial, at least to people with below-average web skills...   :)
 
