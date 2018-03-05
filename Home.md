@@ -18,4 +18,28 @@ Let's start with some of the key links from the Homepage:
 
 * https://www.reddit.com/r/c64/
 
+#Rebuilding
+
+Recreating this project is non-trivial, at least to people with below-average web skills...   :)
+
+So here are logged attempts recreating this.
+
+## Integration into jsfiddle
+
+This was done by: 
+
+. At the following fiddle: https://jsfiddle.net/diydsp/adgt2jcd/10/
+. Adding https://rjanicek.github.io/vice.js/js/x64.js as a resource
+
+
+.Error message
+> The following error message appears first on the console, twice.  Due to this, the rest of the page malfunctions.
+Blocked loading mixed active content “http://rjanicek.github.io/vice.js/js/x64.js”
+
+This is I don't understand because the address was entered as https.  Access to x64.js through the URL from other browser tabs functions properly.  I searched x64.js for references to http:// but none of them matched the rest of the URL!  Can anyone help?
+
+
+
+Notes on Emscripten:
+* https://forums.tigsource.com/index.php?topic=33268.0
 
